@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+faker
+xgboost
+tensorflow
+fastapi
+uvicorn
+shap
+matplotlib
+seaborn
+requests
